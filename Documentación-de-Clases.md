@@ -1,5 +1,3 @@
-# Documentación de Clases
-
 ## Clase Producto
 - Propiedades: id, nombre, precio
 - Métodos: calcularDescuento()
